@@ -2,6 +2,7 @@
 google.com, pub-3962745657907431, DIRECT, f08c47fec0942fa0
 
 # Meta Audience Network
+facebook.com, 1124120821775499, DIRECT, c3e20eee3f780d68
 facebook.com, 1100834908586534, RESELLER, c3e20eee3f780d68
 facebook.com, 1188690853237733, RESELLER, c3e20eee3f780d68
 
